@@ -1,5 +1,5 @@
 // Network-first for the page (so new builds show), cache-first for icons and media.
-const CACHE = 'mp-20261216050345';
+const CACHE = 'mp-20261216070229';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
